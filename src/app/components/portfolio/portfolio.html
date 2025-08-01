@@ -1,0 +1,15 @@
+<section class="portfolio text-center py-5">
+  <div class="container">
+    <h2 class="text-uppercase fw-bold">Portfolio</h2>
+    <div class="divider my-3">
+      <span class="line"></span>
+      <span class="star"><i class="fa fa-star"></i></span>
+      <span class="line"></span>
+    </div>
+    <div class="row g-4 mt-4">
+      <div class="col-md-4" *ngFor="let img of images">
+        <img [src]="img" class="img-fluid rounded shadow" alt="portfolio image" />
+      </div>
+    </div>
+  </div>
+</section>

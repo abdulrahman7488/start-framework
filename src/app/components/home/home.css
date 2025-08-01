@@ -1,0 +1,25 @@
+.home {
+  background-color: #1abc9c;
+  height: 100vh;
+}
+
+.avatar {
+  width: 250px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.divider .line {
+  width: 70px;
+  height: 4px;
+  background-color: white;
+}
+
+.divider .star i {
+  color: white;
+}
